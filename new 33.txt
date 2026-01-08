@@ -1,0 +1,14 @@
+# Day 1 Lab 1 - Errors Fixed
+
+1. **Provider prefix error**: Used `azure_resource_group` instead of `azurerm_resource_group`
+2. **SSH key path**: Had to generate SSH key and fix file path
+3. **Tags syntax**: Changed from `tags { }` to `tags = { }`
+4. **Wrong references**: [Write what you remember here]
+
+## Time Taken
+- Started: [time]
+- Finished: [time]
+- Total: ~X minutes
+
+## Key Learnings
+- [Write your key takeaways]
